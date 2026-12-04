@@ -1,68 +1,97 @@
+<!-- ═══════════════════════════════════════════════════════════
+  README de profil GitHub — Édition « SYSTÈME »
+  Dépôt à créer (PUBLIC) : hassane-labs/hassane-labs
+  Ce fichier doit s'appeler README.md à la racine du dépôt
+═══════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0221,50:7c3aed,100:ec4899&text=HASSANE&fontColor=ffffff&fontSize=68&fontAlignY=38&animation=fadeIn&desc=Dev%20web%20%C2%B7%20Python%20%26%20Automatisation%20%C2%B7%20Linux&descAlignY=60&descSize=18" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,45:1d4ed8,100:7c3aed&text=HASSANE&fontColor=e0f2fe&fontSize=72&fontAlignY=42&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=%E3%80%8E%20SYST%C3%88ME%20%C2%B7%20JOUEUR%20D%C3%89TECT%C3%89%20%E3%80%8F&descAlignY=68&descSize=16" alt="banner" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=D946EF&center=true&vCenter=true&width=720&lines=Étudiant+en+informatique+%40+BIT+%F0%9F%87%A7%F0%9F%87%AB;Je+construis+des+sites+qui+ont+de+l'%C3%A2me;Python+%C2%B7+Automatisation+%C2%B7+IA;Linux+%3E+tout+le+reste+%F0%9F%90%A7;Isekai+addict+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=50&lines=%5B+SYST%C3%88ME+%5D+Un+nouveau+joueur+a+%C3%A9t%C3%A9+d%C3%A9tect%C3%A9...;%5B+QU%C3%8ATE+%5D+Devenir+le+meilleur+d%C3%A9veloppeur+du+Burkina;%5B+CLASSE+%5D+Dev+Web+%C2%B7+Python+%C2%B7+Automatisation;%5B+ALERTE+%5D+Progression+en+cours...+NIVEAU+UP+%E2%96%B2;ARISE." alt="System typing" />
 </a>
+
+<br/><br/>
+
+![Rang](https://img.shields.io/badge/RANG-E_%E2%86%92_S-38bdf8?style=for-the-badge&labelColor=020617)
+![Niveau](https://img.shields.io/badge/NIVEAU-L2-7c3aed?style=for-the-badge&labelColor=020617)
+![Classe](https://img.shields.io/badge/CLASSE-D%C3%89VELOPPEUR-1d4ed8?style=for-the-badge&labelColor=020617)
+![Zone](https://img.shields.io/badge/ZONE-BURKINA_FASO-0ea5e9?style=for-the-badge&labelColor=020617)
+![Visiteurs](https://komarev.com/ghpvc/?username=hassane-labs&label=JOUEURS+VUS&color=1d4ed8&style=for-the-badge&labelColor=020617)
+
+</div>
 
 <br/>
 
-![Localisation](https://img.shields.io/badge/Burkina_Faso-Koudougou-7c3aed?style=for-the-badge&logo=googlemaps&logoColor=white)
-![Études](https://img.shields.io/badge/BIT-Licence_2_Informatique-ec4899?style=for-the-badge&logo=academia&logoColor=white)
-![Statut](https://img.shields.io/badge/Freelance-Disponible-22c55e?style=for-the-badge&logo=upwork&logoColor=white)
-![Visiteurs](https://komarev.com/ghpvc/?username=USERNAME&label=Visiteurs&color=d946ef&style=for-the-badge)
-
-</div>
-
----
-
-## `> whoami`
-
-```bash
-$ cat hassane.txt
-
-nom         : Hassane
-rôle        : Étudiant en informatique (L2) · Dev web · Freelance
-école       : Burkina Institute of Technology (BIT), Koudougou
-base        : Burkina Faso 🇧🇫
-langues     : Français (natif) · English (B1, en progression)
-marque      : Digitium LTD — solutions digitales
-focus       : Python, automatisation, outils IA, sites web sur mesure
-OS          : Ubuntu GNOME, personnalisé jusqu'à l'obsession
-passion     : Anime (isekai, action fantasy, héros OP) · création vidéo
+```ansi
+╔════════════════════════════════════════════════════════════╗
+║                [ FENÊTRE DE STATUT ]                       ║
+╠════════════════════════════════════════════════════════════╣
+║  NOM        : Hassane                                      ║
+║  TITRE      : « Celui qui monte en niveau »                ║
+║  CLASSE     : Développeur Web / Automatisation Python      ║
+║  GUILDE     : Burkina Institute of Technology (BIT)        ║
+║  ORGANISATION : Digitium LTD                               ║
+║  NIVEAU     : 2   (Licence 2 — en ascension)               ║
+║  LANGUES    : Français ★★★★★ · English ★★★☆☆               ║
+║  HP         : ████████████████████  ∞  (café + motivation) ║
+║  MP         : ████████████████░░░░  80%                    ║
+╚════════════════════════════════════════════════════════════╝
 ```
 
-Je transforme des idées en interfaces qui bougent, en scripts qui automatisent et en outils que les gens utilisent vraiment. Je travaille aussi comme freelance en annotation de données IA et en développement web.
+---
+
+## ⚔️ `[ STATISTIQUES ]`
+
+```text
+ FORCE         (Développement web)     ████████████████░░░░   16
+ INTELLIGENCE  (Python / Algo)         ███████████████░░░░░   15
+ AGILITÉ       (Automatisation)        ██████████████░░░░░░   14
+ ENDURANCE     (Débogage jusqu'à 3h)   ██████████████████░░   18
+ PERCEPTION    (Linux / Terminal)      ███████████████░░░░░   15
+ CHANCE        (Ça compile du 1er coup) ██░░░░░░░░░░░░░░░░░░   02
+ ─────────────────────────────────────────────────────────────
+ POINTS DISPONIBLES : +5   →   [ Algorithmique avancée ]
+```
 
 ---
 
-## 🛠️ Stack
+## 🗡️ `[ COMPÉTENCES ACTIVES ]`
 
 <div align="center">
 
-![Skills](https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,java,firebase,git,github,linux,ubuntu,bash&theme=dark)
+![Skills](https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,java,firebase,git,github&theme=dark)
 
 </div>
 
-| Domaine | Ce que j'utilise |
+## 🌑 `[ ARMÉE DES OMBRES ]` — environnement & outils
+
+<div align="center">
+
+![Shadows](https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,vscode,gnome&theme=dark)
+
+</div>
+
+| Ombre | Rôle |
 |---|---|
-| 🌐 **Front** | HTML, CSS, JavaScript vanilla, React, animations canvas |
-| 🐍 **Back & scripts** | Python, Node.js, Bash, CLI tools |
-| 🗄️ **Données** | Firebase Realtime Database, JSON |
-| ☕ **Académique** | Java, POO, UML (cours BIT) |
-| 🐧 **Environnement** | Ubuntu, GNOME, Flatpak, Waydroid, terminal |
+| 🐧 **Ubuntu GNOME** | Base d'opérations personnalisée jusqu'à l'obsession |
+| 🐍 **Python** | Scripts, bots, automatisation |
+| ⌨️ **Terminal** | Arme principale |
+| 🤖 **Agents IA / CLI** | Renforts pour les raids de code |
 
 ---
 
-## 🚀 Projets
+## 🏰 `[ DONJONS CONQUIS ]`
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
 ### 🍽️ Étoile d'Afrique
-Site complet pour un restaurant burkinabè : accueil, menu, **réservation**, **dashboard client** et contact. HTML/CSS/JS vanilla, sans framework, déployé sur GitHub Pages.
+![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
+
+Site complet pour un restaurant burkinabè : **réservation**, **dashboard client**, menu, contact. HTML/CSS/JS vanilla, déployé sur GitHub Pages.
 
 `HTML` `CSS` `JavaScript` `JSON`
 
@@ -70,6 +99,8 @@ Site complet pour un restaurant burkinabè : accueil, menu, **réservation**, **
     <td width="50%" valign="top">
 
 ### 📰 AnimePulse / ShonenPulse
+![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
+
 Plateforme d'actualités anime & manga. Landing page soignée, données via API.
 
 `React` `JavaScript` `APIs`
@@ -80,33 +111,41 @@ Plateforme d'actualités anime & manga. Landing page soignée, données via API.
     <td width="50%" valign="top">
 
 ### 🚚 QuickDeliver_BF
-Système de gestion de livraison en Python, projet de groupe à BIT.
+![rang](https://img.shields.io/badge/DONJON-RANG_C-7c3aed?style=flat-square&labelColor=020617)
 
-`Python` `POO` `Travail d'équipe`
+Système de gestion de livraison en Python. Raid en groupe à BIT.
+
+`Python` `POO` `Équipe`
 
     </td>
     <td width="50%" valign="top">
 
 ### 🌙 NOOR EL ATFAL
+![rang](https://img.shields.io/badge/DONJON-RANG_C-7c3aed?style=flat-square&labelColor=020617)
+
 Programme d'éducation islamique pour enfants et adolescents : identité digitale et contenus.
 
-`Branding` `Contenu` `Digital`
+`Branding` `Contenu`
 
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### 🤖 Automatisation & IA
-Bot Telegram en Python (Telethon) avec reprise de progression, scripts d'auto-configuration réseau sous Ubuntu, expérimentations d'agents IA en ligne de commande.
+### 🤖 Bots & Automatisation
+![rang](https://img.shields.io/badge/DONJON-RANG_A-1d4ed8?style=flat-square&labelColor=020617)
 
-`Python` `Telethon` `Bash` `CLI`
+Bot Telegram (Telethon) avec reprise de progression, scripts d'auto-configuration réseau sous Ubuntu, outils en ligne de commande.
+
+`Python` `Telethon` `Bash`
 
     </td>
     <td width="50%" valign="top">
 
 ### 🖥️ Univers Linux
-Fonds d'écran animés HTML/CSS/canvas (Matrix rain, séquence de boot terminal) pour mon bureau GNOME.
+![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
+
+Fonds d'écran animés HTML/canvas (Matrix rain, boot terminal) pour GNOME.
 
 `Canvas` `GNOME` `Ubuntu`
 
@@ -116,54 +155,69 @@ Fonds d'écran animés HTML/CSS/canvas (Matrix rain, séquence de boot terminal)
 
 ---
 
-## 🎨 Mon portrait ASCII vivant
+## 📜 `[ QUÊTES QUOTIDIENNES ]`
 
-<!--
-  Quand ton Living-ASCII-Portrait sera généré :
-  1. Exporte-le en GIF ou en vidéo courte
-  2. Mets-le dans ce dépôt (ex. assets/portrait.gif)
-  3. Décommente la ligne ci-dessous
--->
-
-<!-- <div align="center"><img src="assets/portrait.gif" width="420" alt="Portrait ASCII animé" /></div> -->
+```text
+ ┌──────────────────────────────────────────────────────┐
+ │  [✔] Coder au moins 1 heure                          │
+ │  [✔] Pousser un commit                               │
+ │  [ ] Résoudre 1 exercice d'algorithmique   (0/1)     │
+ │  [ ] Pratiquer l'anglais 15 minutes        (0/15)    │
+ │                                                      │
+ │  ⚠ ATTENTION : l'échec d'une quête entraîne          │
+ │    une pénalité (pas de Netflix ce soir).            │
+ └──────────────────────────────────────────────────────┘
+```
 
 ---
 
-## 📊 Statistiques GitHub
+## 📈 `[ PROGRESSION DU JOUEUR ]`
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hassane-labs&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221&title_color=d946ef&icon_color=7c3aed&text_color=e9d5ff" alt="Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassane-labs&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=d946ef&text_color=e9d5ff" alt="Langages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=hassane-labs&show_icons=true&hide_border=false&bg_color=020617&title_color=38bdf8&icon_color=7c3aed&text_color=bae6fd&border_color=1e3a8a" alt="Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassane-labs&layout=compact&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=bae6fd&border_color=1e3a8a" alt="Langages" />
 
-<img src="https://streak-stats.demolab.com?user=hassane-labs&theme=radical&hide_border=true&background=0d0221&ring=d946ef&fire=ec4899&currStreakLabel=e9d5ff" alt="Streak" />
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=hassane-labs&theme=dark&background=020617&ring=38bdf8&fire=7c3aed&currStreakLabel=bae6fd&sideLabels=bae6fd&border=1e3a8a" alt="Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassane-labs&bg_color=020617&color=38bdf8&line=7c3aed&point=e0f2fe&area=true&area_color=1d4ed8&hide_border=true&title_color=38bdf8" alt="Activité" />
 
 </div>
 
 ---
 
-## 🎯 En ce moment
+## 🎯 `[ OBJECTIF ACTUEL ]`
 
-- 🔭 Je consolide mes bases en **algorithmique** pour monter très haut
-- 🐍 Je pousse mes projets d'**automatisation Python**
-- 🌍 Je développe **Digitium**, ma marque de solutions digitales
-- 💼 J'ouvre mon profil aux missions freelance (web, annotation IA)
-- 🇬🇧 Je progresse en anglais, un peu plus chaque jour
+- 🔥 Réapprendre l'**algorithmique** de la base jusqu'à un niveau très avancé
+- 🐍 Monter en puissance sur l'**automatisation Python** et les outils IA
+- 🌍 Faire grandir **Digitium**, ma marque de solutions digitales
+- 💼 Prendre des missions freelance (développement web, annotation IA)
+- 🇬🇧 Passer l'anglais de B1 vers l'aisance totale
 
 ---
 
-## 📫 Me contacter
+## 📡 `[ ENVOYER UNE REQUÊTE AU SYSTÈME ]`
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-hassanegueswende18%40gmail.com-ec4899?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanegueswende18@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mon_profil-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Bient%C3%B4t_en_ligne-d946ef?style=for-the-badge&logo=githubpages&logoColor=white)](https://hassane-labs.github.io)
+[![Email](https://img.shields.io/badge/EMAIL-hassanegueswende18%40gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617)](mailto:hassanegueswende18@gmail.com)
+[![GitHub](https://img.shields.io/badge/GITHUB-hassane--labs-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=020617)](https://github.com/hassane-labs)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EN_CONSTRUCTION-1d4ed8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=020617)](https://hassane-labs.github.io)
+
+<!-- Ajoute ton LinkedIn ici quand ton profil est prêt :
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECTER-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617)](https://www.linkedin.com/in/TON-LIEN)
+-->
 
 <br/>
 
-*« Le code, c'est comme un isekai : on repart de zéro, mais avec la ferme intention de devenir overpowered. »* ⚔️
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=1500&color=7C3AED&center=true&vCenter=true&width=500&height=60&lines=%E3%80%8E+ARISE+%E3%80%8F;Je+ne+suis+pas+encore+le+plus+fort.;Mais+je+monte+en+niveau+chaque+jour." alt="Arise" />
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:ec4899,50:7c3aed,100:0d0221&section=footer" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7c3aed,50:1d4ed8,100:020617&section=footer" alt="footer" />
 
 </div>
