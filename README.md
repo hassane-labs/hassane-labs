@@ -1,223 +1,491 @@
-<!-- ═══════════════════════════════════════════════════════════
-  README de profil GitHub — Édition « SYSTÈME »
-  Dépôt à créer (PUBLIC) : hassane-labs/hassane-labs
-  Ce fichier doit s'appeler README.md à la racine du dépôt
-═══════════════════════════════════════════════════════════ -->
+<!--
+╔══════════════════════════════════════════════════════════════╗
+║                  HASSANE-LABS | AKATSUKI                     ║
+║                                                              ║
+║  Organisation : DIGITIUM LTD                                  ║
+║  Rang        : S                                              ║
+║  Statut      : ACTIF                                          ║
+║  Devise      : Transformer les idées en systèmes.             ║
+╚══════════════════════════════════════════════════════════════╝
+-->
+
+<!-- ==================== BANNIÈRE ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:020617,45:1d4ed8,100:7c3aed&text=HASSANE&fontColor=e0f2fe&fontSize=72&fontAlignY=42&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=%E3%80%8E%20SYST%C3%88ME%20%C2%B7%20JOUEUR%20D%C3%89TECT%C3%89%20%E3%80%8F&descAlignY=68&descSize=16" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:450a0a,100:b91c1c&height=220&section=header&text=HASSANE&fontSize=75&fontColor=f5f5f5&fontAlignY=38&desc=THE%20SHADOW%20ENGINEER%20%7C%20HASSANE-LABS&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=780&height=50&lines=%5B+SYST%C3%88ME+%5D+Un+nouveau+joueur+a+%C3%A9t%C3%A9+d%C3%A9tect%C3%A9...;%5B+QU%C3%8ATE+%5D+Devenir+le+meilleur+d%C3%A9veloppeur+du+Burkina;%5B+CLASSE+%5D+Dev+Web+%C2%B7+Python+%C2%B7+Automatisation;%5B+ALERTE+%5D+Progression+en+cours...+NIVEAU+UP+%E2%96%B2;ARISE." alt="System typing" />
-</a>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=800&lines=BIENVENUE+DANS+MON+MONDE...;JE+TRANSFORME+LES+ID%C3%89ES+EN+CODE.;LA+CONNAISSANCE+EST+MON+ARME.;LINUX+%7C+PYTHON+%7C+WEB+DEVELOPMENT;DIGITIUM+LTD+%E2%80%94+BUILDING+THE+FUTURE." alt="Animation de présentation" />
 
 <br/><br/>
 
-![Rang](https://img.shields.io/badge/RANG-E_%E2%86%92_S-38bdf8?style=for-the-badge&labelColor=020617)
-![Niveau](https://img.shields.io/badge/NIVEAU-L2-7c3aed?style=for-the-badge&labelColor=020617)
-![Classe](https://img.shields.io/badge/CLASSE-D%C3%89VELOPPEUR-1d4ed8?style=for-the-badge&labelColor=020617)
-![Zone](https://img.shields.io/badge/ZONE-BURKINA_FASO-0ea5e9?style=for-the-badge&labelColor=020617)
-![Visiteurs](https://komarev.com/ghpvc/?username=hassane-labs&label=JOUEURS+VUS&color=1d4ed8&style=for-the-badge&labelColor=020617)
-
-</div>
+<img src="https://img.shields.io/badge/RANG-S-b91c1c?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/ORGANISATION-AKATSUKI-b91c1c?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/PAYS-BURKINA%20FASO-ef4444?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/STATUT-ACTIF-ef4444?style=for-the-badge&labelColor=0a0a0a" />
 
 <br/>
 
-```ansi
-╔════════════════════════════════════════════════════════════╗
-║                [ FENÊTRE DE STATUT ]                       ║
-╠════════════════════════════════════════════════════════════╣
-║  NOM        : Hassane                                      ║
-║  TITRE      : « Celui qui monte en niveau »                ║
-║  CLASSE     : Développeur Web / Automatisation Python      ║
-║  GUILDE     : Burkina Institute of Technology (BIT)        ║
-║  ORGANISATION : Digitium LTD                               ║
-║  NIVEAU     : 2   (Licence 2 — en ascension)               ║
-║  LANGUES    : Français ★★★★★ · English ★★★☆☆               ║
-║  HP         : ████████████████████  ∞  (café + motivation) ║
-║  MP         : ████████████████░░░░  80%                    ║
-╚════════════════════════════════════════════════════════════╝
-```
+<img src="https://img.shields.io/badge/ÉTUDIANT-LICENCE%202-f5f5f5?style=for-the-badge&labelColor=27272a" />
+<img src="https://img.shields.io/badge/DEV-WEB%20%26%20PYTHON-b91c1c?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/FREELANCE-AVAILABLE-ef4444?style=for-the-badge&labelColor=0a0a0a" />
+
+<br/><br/>
+
+**« Dans l'ombre, les idées deviennent des armes. »**
+
+</div>
 
 ---
 
-## ⚔️ `[ STATISTIQUES ]`
+# 01. 🩸 FICHE DU BINGO BOOK
+
+> **DOSSIER CONFIDENTIEL — CLASSIFICATION S**
+>
+> Toute tentative d'analyse de ce profil est considérée comme une mission de reconnaissance.
+
+<div align="center">
 
 ```text
- FORCE         (Développement web)     ████████████████░░░░   16
- INTELLIGENCE  (Python / Algo)         ███████████████░░░░░   15
- AGILITÉ       (Automatisation)        ██████████████░░░░░░   14
- ENDURANCE     (Débogage jusqu'à 3h)   ██████████████████░░   18
- PERCEPTION    (Linux / Terminal)      ███████████████░░░░░   15
- CHANCE        (Ça compile du 1er coup) ██░░░░░░░░░░░░░░░░░░   02
- ─────────────────────────────────────────────────────────────
- POINTS DISPONIBLES : +5   →   [ Algorithmique avancée ]
+              ╔══════════════════════════════╗
+              ║       BINGO BOOK             ║
+              ║     DOSSIER CLASSÉ S         ║
+              ╠══════════════════════════════╣
+              ║                              ║
+              ║       IDENTITÉ : HASSANE     ║
+              ║       ALIAS    : LABS        ║
+              ║       RANG     : S           ║
+              ║       STATUT   : ACTIF       ║
+              ║                              ║
+              ║       SPÉCIALITÉ :           ║
+              ║       CODE & AUTOMATISATION  ║
+              ║                              ║
+              ║       MENACE : ÉVOLUTIVE     ║
+              ║                              ║
+              ╚══════════════════════════════╝
 ```
 
----
-
-## 🗡️ `[ COMPÉTENCES ACTIVES ]`
-
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=html,css,js,react,python,nodejs,java,firebase,git,github&theme=dark)
-
 </div>
 
-## 🌑 `[ ARMÉE DES OMBRES ]` — environnement & outils
+| Attribut | Informations |
+|:---|:---|
+| Nom | Hassane |
+| Identifiant | `hassane-labs` |
+| Rang | Criminel informatique de classe S |
+| Affiliation | Digitium LTD |
+| Localisation | Burkina Faso 🇧🇫 |
+| Statut | Étudiant en Licence 2 Informatique |
+| Spécialité | Développement, Python, Linux, automatisation |
+| Prime | 1 000 000 lignes de code propres 💀 |
+| Dernière position connue | Derrière un terminal Ubuntu |
+| Niveau de danger | ⚠️ Élevé pour les bugs |
+| Faiblesse connue | Les erreurs de syntaxe à 3 heures du matin |
+
+**Avis des autorités :**
+
+Individu particulièrement intéressé par les technologies, les systèmes informatiques et la création de solutions numériques.
+
+Son niveau de danger augmente à chaque nouveau projet terminé.
+
+---
+
+# 02. 💍 MON BAGUE ET MON ANNEAU
 
 <div align="center">
-
-![Shadows](https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,vscode,gnome&theme=dark)
-
-</div>
-
-| Ombre | Rôle |
-|---|---|
-| 🐧 **Ubuntu GNOME** | Base d'opérations personnalisée jusqu'à l'obsession |
-| 🐍 **Python** | Scripts, bots, automatisation |
-| ⌨️ **Terminal** | Arme principale |
-| 🤖 **Agents IA / CLI** | Renforts pour les raids de code |
-
----
-
-## 🏰 `[ DONJONS CONQUIS ]`
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🍽️ Étoile d'Afrique
-![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
-
-Site complet pour un restaurant burkinabè : **réservation**, **dashboard client**, menu, contact. HTML/CSS/JS vanilla, déployé sur GitHub Pages.
-
-`HTML` `CSS` `JavaScript` `JSON`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 📰 AnimePulse / ShonenPulse
-![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
-
-Plateforme d'actualités anime & manga. Landing page soignée, données via API.
-
-`React` `JavaScript` `APIs`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🚚 QuickDeliver_BF
-![rang](https://img.shields.io/badge/DONJON-RANG_C-7c3aed?style=flat-square&labelColor=020617)
-
-Système de gestion de livraison en Python. Raid en groupe à BIT.
-
-`Python` `POO` `Équipe`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🌙 NOOR EL ATFAL
-![rang](https://img.shields.io/badge/DONJON-RANG_C-7c3aed?style=flat-square&labelColor=020617)
-
-Programme d'éducation islamique pour enfants et adolescents : identité digitale et contenus.
-
-`Branding` `Contenu`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🤖 Bots & Automatisation
-![rang](https://img.shields.io/badge/DONJON-RANG_A-1d4ed8?style=flat-square&labelColor=020617)
-
-Bot Telegram (Telethon) avec reprise de progression, scripts d'auto-configuration réseau sous Ubuntu, outils en ligne de commande.
-
-`Python` `Telethon` `Bash`
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🖥️ Univers Linux
-![rang](https://img.shields.io/badge/DONJON-RANG_B-38bdf8?style=flat-square&labelColor=020617)
-
-Fonds d'écran animés HTML/canvas (Matrix rain, boot terminal) pour GNOME.
-
-`Canvas` `GNOME` `Ubuntu`
-
-    </td>
-  </tr>
-</table>
-
----
-
-## 📜 `[ QUÊTES QUOTIDIENNES ]`
 
 ```text
- ┌──────────────────────────────────────────────────────┐
- │  [✔] Coder au moins 1 heure                          │
- │  [✔] Pousser un commit                               │
- │  [ ] Résoudre 1 exercice d'algorithmique   (0/1)     │
- │  [ ] Pratiquer l'anglais 15 minutes        (0/15)    │
- │                                                      │
- │  ⚠ ATTENTION : l'échec d'une quête entraîne          │
- │    une pénalité (pas de Netflix ce soir).            │
- └──────────────────────────────────────────────────────┘
+                 .-=========-.
+              .-'             '-.
+            .'                   '.
+           /                       \
+          |          🔴             |
+          |       HASSANE            |
+          |                         |
+           \                       /
+            '.                   .'
+              '-._____________.-'
+
+               ANNEAU : LABS
+               POSITION : ÉVOLUTIVE
 ```
 
----
+### 🔴 ANNEAU PERSONNEL : LABS
 
-## 📈 `[ PROGRESSION DU JOUEUR ]`
+**Spécialité : L'ART DE LA CONSTRUCTION NUMÉRIQUE**
 
-<div align="center">
+Mon pouvoir ne repose pas sur une technique unique.
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=hassane-labs&show_icons=true&hide_border=false&bg_color=020617&title_color=38bdf8&icon_color=7c3aed&text_color=bae6fd&border_color=1e3a8a" alt="Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassane-labs&layout=compact&hide_border=false&bg_color=020617&title_color=38bdf8&text_color=bae6fd&border_color=1e3a8a" alt="Langages" />
+Il réside dans ma capacité à comprendre un problème, concevoir une solution et la transformer en un système fonctionnel.
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=hassane-labs&theme=dark&background=020617&ring=38bdf8&fire=7c3aed&currStreakLabel=bae6fd&sideLabels=bae6fd&border=1e3a8a" alt="Streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassane-labs&bg_color=020617&color=38bdf8&line=7c3aed&point=e0f2fe&area=true&area_color=1d4ed8&hide_border=true&title_color=38bdf8" alt="Activité" />
+| Domaine | Pouvoir |
+|:---|:---|
+| Python | Automatisation et logique |
+| Développement Web | Création d'expériences numériques |
+| Linux | Maîtrise de l'environnement système |
+| Algorithmique | Résolution de problèmes |
+| IA | Exploration et intégration de modèles |
+| Freelance | Transformation des compétences en services |
 
 </div>
 
 ---
 
-## 🎯 `[ OBJECTIF ACTUEL ]`
+# 03. ⚔️ JUTSUS — ARSENAL TECHNIQUE
 
-- 🔥 Réapprendre l'**algorithmique** de la base jusqu'à un niveau très avancé
-- 🐍 Monter en puissance sur l'**automatisation Python** et les outils IA
-- 🌍 Faire grandir **Digitium**, ma marque de solutions digitales
-- 💼 Prendre des missions freelance (développement web, annotation IA)
-- 🇬🇧 Passer l'anglais de B1 vers l'aisance totale
+Mes techniques sont classées selon leur niveau de maîtrise et leur évolution.
 
----
+## 🔴 Techniques interdites — Rang S
 
-## 📡 `[ ENVOYER UNE REQUÊTE AU SYSTÈME ]`
+| Technique | Description |
+|:---|:---|
+| Python | Programmation, scripts et automatisation |
+| Linux / Ubuntu | Administration et utilisation avancée du terminal |
+| Algorithmique | Logique, conditions, boucles et résolution de problèmes |
+| Git & GitHub | Gestion de versions et collaboration |
 
-<div align="center">
+## ⚫ Techniques de rang A
 
-[![Email](https://img.shields.io/badge/EMAIL-hassanegueswende18%40gmail.com-38bdf8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=020617)](mailto:hassanegueswende18@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-hassane--labs-7c3aed?style=for-the-badge&logo=github&logoColor=white&labelColor=020617)](https://github.com/hassane-labs)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EN_CONSTRUCTION-1d4ed8?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=020617)](https://hassane-labs.github.io)
+| Technique | Description |
+|:---|:---|
+| Java | Programmation orientée objet |
+| SQL | Gestion et interrogation de bases de données |
+| HTML / CSS | Structure et présentation Web |
+| JavaScript | Développement Web |
+| Shell / Bash | Scripts et automatisation système |
 
-<!-- Ajoute ton LinkedIn ici quand ton profil est prêt :
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECTER-0ea5e9?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617)](https://www.linkedin.com/in/TON-LIEN)
--->
+## 🩸 Techniques en développement — Rang B
+
+| Technique | Description |
+|:---|:---|
+| React | Exploration du développement front-end |
+| Docker | Découverte de la conteneurisation |
+| Ollama | Exécution locale de modèles IA |
+| API REST | Communication entre applications |
+| Réseaux | Protocoles, DNS, HTTP et configuration réseau |
+| Cybersécurité | Exploration des systèmes et de leur protection |
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=2500&pause=1500&color=7C3AED&center=true&vCenter=true&width=500&height=60&lines=%E3%80%8E+ARISE+%E3%80%8F;Je+ne+suis+pas+encore+le+plus+fort.;Mais+je+monte+en+niveau+chaque+jour." alt="Arise" />
+### 🧬 PARCHEMIN DES TECHNOLOGIES
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,mysql,git,github,linux,bash,vscode,docker&theme=dark&perline=7" />
+
+</div>
+
+---
+
+# 04. 📜 MISSIONS ACCOMPLIES
+
+> Chaque projet est une mission. Chaque ligne de code est une trace laissée dans l'histoire.
+
+## 🩸 Archives des missions
+
+### MISSION 001 — BLOC-NOTES PYTHON
+
+<img src="https://img.shields.io/badge/RANG-B-27272a?style=flat-square&labelColor=b91c1c" />
+<img src="https://img.shields.io/badge/STATUT-EN%20DÉVELOPPEMENT-27272a?style=flat-square" />
+
+**Objectif :** Construire une application de prise de notes en Python.
+
+**Fonctionnalités :**
+- Création de notes textuelles.
+- Lecture des fichiers.
+- Gestion des erreurs avec `try/except`.
+- Gestion des fichiers avec `os`.
+- Horodatage des créations et modifications.
+
+**Technologies :** Python, fichiers TXT, OS, Datetime.
+
+Repository : `BlocNotesPython`
+
+---
+
+### MISSION 002 — ÉTOILE D'AFRIQUE
+
+<img src="https://img.shields.io/badge/RANG-A-b91c1c?style=flat-square&labelColor=0a0a0a" />
+
+**Objectif :** Développer une présence numérique autour d'un projet web.
+
+**Technologies :** HTML, CSS, JavaScript, GitHub Pages.
+
+**Déploiement :**
+https://hassane-labs.github.io/etoile-d-afrique/
+
+---
+
+### MISSION 003 — MY WIFE BIRTHDAY
+
+<img src="https://img.shields.io/badge/RANG-A-b91c1c?style=flat-square&labelColor=0a0a0a" />
+
+**Objectif :** Concevoir une expérience web personnalisée pour un événement spécial.
+
+**Particularité :** Une création numérique avec une approche personnelle et interactive.
+
+**Technologies :** HTML, CSS, JavaScript, GitHub Pages.
+
+Repository : `My_Wife_Birthday`
+
+---
+
+### MISSION 004 — ANIMEPULSE
+
+<img src="https://img.shields.io/badge/RANG-A-b91c1c?style=flat-square&labelColor=0a0a0a" />
+
+**Objectif :** Explorer la création d'une plateforme web orientée anime.
+
+**Technologies :** Développement Web.
+
+<!-- À COMPLÉTER : ajouter le lien du dépôt et les fonctionnalités réellement terminées. -->
+
+---
+
+### MISSION 005 — QUIZ POUR COUPLE
+
+<img src="https://img.shields.io/badge/RANG-B-27272a?style=flat-square&labelColor=b91c1c" />
+
+**Objectif :** Créer une expérience interactive sous forme de quiz.
+
+**Technologies :** HTML, CSS, JavaScript.
+
+<!-- À COMPLÉTER : ajouter le lien du dépôt et les fonctionnalités. -->
+
+---
+
+### MISSION 006 — LABORATOIRE LINUX
+
+<img src="https://img.shields.io/badge/RANG-S-b91c1c?style=flat-square&labelColor=0a0a0a" />
+
+**Objectif :** Explorer, configurer et automatiser un environnement Linux.
+
+**Opérations réalisées :**
+- Utilisation avancée du terminal Ubuntu.
+- Installation et gestion de logiciels.
+- Configuration de GNOME.
+- Scripts Bash.
+- Virtualisation et expérimentation avec Waydroid.
+- Configuration réseau.
+- Exploration des outils de développement.
+
+**Environnement :** Ubuntu, Bash, Git, VS Code.
+
+---
+
+<div align="center">
+
+**D'AUTRES MISSIONS SONT EN COURS DE PRÉPARATION...**
+
+`CLASSIFICATION : CONFIDENTIELLE`
+
+</div>
+
+---
+
+# 05. 🏴 L'ORGANISATION — DIGITIUM LTD
+
+<div align="center">
+
+```text
+       ██████╗ ██╗ ██████╗ ██╗████████╗██╗██╗   ██╗███╗   ███╗
+       ██╔══██╗██║██╔════╝ ██║╚══██╔══╝██║██║   ██║████╗ ████║
+       ██║  ██║██║██║  ███╗██║   ██║   ██║██║   ██║██╔████╔██║
+       ██║  ██║██║██║   ██║██║   ██║   ██║██║   ██║██║╚██╔╝██║
+       ██████╔╝██║╚██████╔╝██║   ██║   ██║╚██████╔╝██║ ╚═╝ ██║
+       ╚═════╝ ╚═╝ ╚═════╝ ╚═╝   ╚═╝   ╚═╝ ╚═════╝ ╚═╝     ╚═╝
+
+                    D I G I T I U M   L T D
+```
+
+### TECHNOLOGIE. INNOVATION. CRÉATION.
+
+</div>
+
+**Digitium LTD** représente mon ambition entrepreneuriale : développer des solutions numériques, transformer des idées en produits et construire une organisation tournée vers l'innovation.
+
+### 🖥️ Mon quartier général
+
+| Ressource | Configuration |
+|:---|:---|
+| Ordinateur | HP Pavilion 15-eg0xxx |
+| Processeur | Intel Core i5-1135G7 |
+| Mémoire RAM | 8 Go |
+| Système | Ubuntu Linux |
+| Éditeur | Visual Studio Code |
+| Contrôle de version | Git / GitHub |
+| IA locale | Ollama |
+| Terminal | Bash |
+| Mobile | Android / Termux |
+
+### 🔧 Mes outils de combat
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ubuntu,linux,bash,vscode,git,github,postman,docker,python&theme=dark&perline=5" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OS-Ubuntu-b91c1c?style=for-the-badge&logo=ubuntu&logoColor=white&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/EDITOR-VS%20CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/AI-OLLAMA-black?style=for-the-badge&logo=ollama&logoColor=white" />
+
+</div>
+
+### 🤖 Intelligence artificielle
+
+Je m'intéresse particulièrement aux outils d'IA capables d'améliorer le développement logiciel.
+
+Mes explorations comprennent :
+
+- Ollama et les modèles locaux.
+- Qwen Code.
+- Assistants IA intégrés aux éditeurs.
+- Génération et analyse de code.
+- Automatisation des tâches répétitives.
+- Vérification du code généré par IA.
+
+**Ma philosophie :** l'IA est un outil puissant, mais comprendre le code reste indispensable.
+
+---
+
+# 06. 👁️ SHARINGAN — STATISTIQUES GITHUB
+
+> L'observation révèle les habitudes. Les contributions révèlent la discipline.
+
+<div align="center">
+
+### 🔴 PROFIL DE COMBAT
+
+<img src="https://github-readme-stats.vercel.app/api?username=hassane-labs&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ef4444&icon_color=b91c1c&text_color=f5f5f5&ring_color=b91c1c&include_all_commits=true" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassane-labs&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ef4444&text_color=f5f5f5&langs_count=8" width="49%" />
+
+<br/><br/>
+
+### ⚡ SÉRIE DE CONTRIBUTIONS
+
+<img src="https://streak-stats.demolab.com?user=hassane-labs&theme=dark&hide_border=true&background=0a0a0a&ring=b91c1c&fire=ef4444&currStreakLabel=ef4444&sideLabels=f5f5f5&dates=999999" width="80%" />
+
+<br/><br/>
+
+### 📈 ACTIVITÉ DU NINJA
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassane-labs&bg_color=0a0a0a&color=f5f5f5&line=b91c1c&point=ef4444&area=true&hide_border=true&custom_title=ACTIVIT%C3%89%20DE%20HASSANE-LABS" width="100%" />
+
+</div>
+
+---
+
+# 07. 🎯 OBJECTIFS DE L'ORGANISATION
+
+**La puissance ne s'acquiert pas en un jour. Elle se construit mission après mission.**
+
+Voici les priorités actuelles de mon organisation :
+
+| Objectif | Mission | Priorité |
+|:---|:---|:---:|
+| Algorithmique avancée | Renforcer ma capacité à résoudre des problèmes complexes | 🔴 |
+| Python | Aller vers un niveau avancé et construire des applications solides | 🔴 |
+| Développement Web | Approfondir les technologies modernes | 🔴 |
+| Freelance | Développer mon activité et travailler sur des projets clients | 🔴 |
+| Intelligence artificielle | Maîtriser les assistants et modèles locaux | 🟠 |
+| Linux | Approfondir l'administration et l'automatisation | 🟠 |
+| Anglais | Passer du niveau B1 à un niveau supérieur | 🟠 |
+| Architecture logicielle | Apprendre à concevoir des systèmes robustes | 🟠 |
+
+### 📚 Ma méthode d'entraînement
+
+1. Comprendre les fondamentaux avant de passer aux concepts avancés.
+2. Apprendre en construisant de vrais projets.
+3. Expérimenter, tester et corriger mes erreurs.
+4. Comprendre le code plutôt que simplement le copier.
+5. Documenter mes expériences.
+6. Transformer progressivement mes connaissances en compétences professionnelles.
+
+<div align="center">
+
+**OBJECTIF FINAL : DEVENIR UN INGÉNIEUR LOGICIEL COMPLET ET UN ENTREPRENEUR DU NUMÉRIQUE.**
+
+</div>
+
+---
+
+# 08. 🌍 LANGUES DE L'ORGANISATION
+
+| Langue | Niveau |
+|:---|:---|
+| 🇫🇷 Français | Natif |
+| 🇬🇧 Anglais | B1 — Intermédiaire |
+
+---
+
+# 09. 🦅 ENVOIE UN FAUCON MESSAGER
+
+Tu souhaites collaborer, proposer une mission, discuter d'un projet ou simplement échanger autour de la technologie ?
+
+Les canaux de communication sont ouverts.
+
+<div align="center">
+
+<a href="mailto:hassanegueswende18@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-ENVOYER%20UN%20MESSAGE-b91c1c?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0a" />
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:7c3aed,50:1d4ed8,100:020617&section=footer" alt="footer" />
+<a href="https://github.com/hassane-labs">
+<img src="https://img.shields.io/badge/GITHUB-HASSANE--LABS-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a" />
+</a>
+
+<!-- À COMPLÉTER : ajouter LinkedIn si tu possèdes un profil. -->
+<!-- À COMPLÉTER : ajouter ton portfolio personnel si disponible. -->
+<!-- À COMPLÉTER : ajouter le site officiel de Digitium LTD si disponible. -->
+
+<br/><br/>
+
+**EMAIL PROFESSIONNEL**
+
+`hassanegueswende18@gmail.com`
+
+**ORGANISATION**
+
+`DIGITIUM LTD`
+
+**LOCALISATION**
+
+`BURKINA FASO 🇧🇫`
+
+</div>
+
+---
+
+<div align="center">
+
+# 🩸 DEVISE DE L'ORGANISATION
+
+```text
+       " CE N'EST PAS LA PUISSANCE QUI FAIT LE NINJA,
+         MAIS SA VOLONTÉ DE DEVENIR PLUS FORT. "
+
+                    — HASSANE
+```
+
+**Je ne cherche pas simplement à utiliser la technologie.**
+
+**Je veux comprendre comment elle fonctionne, repousser ses limites et créer ce qui n'existe pas encore.**
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILT%20WITH-PASSION-b91c1c?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/POWERED%20BY-COFFEE%20%26%20CODE-ef4444?style=for-the-badge&labelColor=0a0a0a" />
+<img src="https://img.shields.io/badge/MEMBER-DIGITIUM%20LTD-27272a?style=for-the-badge&labelColor=0a0a0a" />
+
+<br/><br/>
+
+**© HASSANE-LABS — ALL RIGHTS RESERVED**
+
+<sub>Un esprit curieux. Un terminal ouvert. Une ambition sans limite.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:450a0a,100:b91c1c&height=130&section=footer" width="100%" />
 
 </div>
