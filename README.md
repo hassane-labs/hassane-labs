@@ -136,7 +136,7 @@ Fonds d'écran animés HTML/CSS/canvas (Matrix rain, séquence de boot terminal)
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=hassane-labs&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221&title_color=d946ef&icon_color=7c3aed&text_color=e9d5ff" alt="Stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassane-labs&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=d946ef&text_color=e9d5ff" alt="Langages" />
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&theme=radical&hide_border=true&background=0d0221&ring=d946ef&fire=ec4899&currStreakLabel=e9d5ff" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=hassane-labs&theme=radical&hide_border=true&background=0d0221&ring=d946ef&fire=ec4899&currStreakLabel=e9d5ff" alt="Streak" />
 
 </div>
 
